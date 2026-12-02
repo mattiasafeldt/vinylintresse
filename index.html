@@ -17,17 +17,24 @@
         </nav>
     </header>
     <main>
+        <div class="hero-container">
         <section class="hero">
             <video class="background-video" autoplay muted loop aria-hidden="true" playsinline>
                 <source src="svartvit-bakgrund.mp4" type="video/mp4">
             </video>
             <h1 class="hero-title">Videobakgrund</h1>
         </section>
+        </div>
         <section class="video-info">
             <h2>Om videon</h2>
             <p>Videon är filmad med min iPhone 17 Pro och exporterad i HandBrake som en webboptimerad MP4-fil utan ljudspår.</p>
             <p>Klippet är implementerat med HTML-elementet <code>&lt;video&gt;</code> tillsammans med <code>loop</code> för att spela upp videon i en loop.
             Med hjälp av CSS gör <code>object-fit: contain</code> att hela videon visas inom ytan bakom rubriken även på mindre skärmar. Rubriken ligger ovanpå videon med hjälp av <code>z-index</code>.</p>
+            <h3>Dokumentation</h3>
+            <ul>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/HTML/Reference/Elements/video" target="_blank" rel="noopener noreferrer">MDN om videolementet och loop</a></li>
+                <li><a href="https://developer.mozilla.org/en-US/docs/Web/CSS/Reference/Properties/object-fit" target="_blank" rel="noopener noreferrer">MDN om object-fit</a></li>
+            </ul>
         </section>
     </main>
     <footer class="site-footer">

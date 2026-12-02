@@ -15,7 +15,7 @@ body {
     padding: 1rem;
     justify-content: space-between;
     gap: 0.75rem;
-    background-color: #171717;
+    background-color: #2b201b;
     color: #f5f5f5;
 }
 .site-header .logo {
@@ -100,6 +100,27 @@ body {
     padding: 0.1em 0.3em;
     color: #38241d;
 }
+.video-info h3 {
+    font-family: Georgia, serif;
+    margin: 1.75rem 0 0.6rem;
+    font-size: 1.15rem;
+    border-top: 1px solid #d5b5a3;
+    padding-top: 0.8rem;
+    max-width: 36rem;
+}
+.video-info h3 + ul {
+    margin-top: 0;
+    list-style: none;
+    padding-inline-start: 0;
+}
+.video-info h3 + ul li + li {
+    margin-top: 0.5rem;
+}
+.video-info a {
+    color: #38241d;
+    text-decoration-color: #e68a5c;
+    text-underline-offset: 0.2em;
+}
 main {
     flex: 1;
     background-color: #f5f1eb;
@@ -107,7 +128,7 @@ main {
 .site-footer {
     display: grid;
     gap: 0.5rem;
-    background-color: #171717;
+    background-color: #2b201b;
     color: #f5f5f5;
     justify-items: center;
     padding: 1rem;
@@ -121,4 +142,27 @@ main {
     text-decoration: underline;
     text-decoration-color: #e68a5c;
     text-decoration-thickness: 2px;
+}
+/*CSS för större skärmar*/
+@media (min-width: 48rem) {
+    .site-header {
+        flex-direction: row;
+        align-items: center;
+        padding-inline: 2rem;
+        justify-content: space-between;
+    }
+    .video-info {
+        padding: 2rem 2rem;
+    }
+    .video-info p {
+        max-width: 65ch;
+    }
+    .hero, .video-info {
+        width: calc(100% - 4rem);
+        max-width: 64rem;
+        margin-inline: auto;
+    }
+    .hero-container {
+        background-color: #171717;
+    }
 }
