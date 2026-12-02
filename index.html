@@ -20,9 +20,19 @@
         <section class="hero">
             <video class="background-video" autoplay muted loop aria-hidden="true" playsinline>
                 <source src="svartvit-bakgrund.mp4" type="video/mp4">
-                Din webbläsare stödjer inte videouppspelningen.
             </video>
+            <h1 class="hero-title">Videobakgrund</h1>
+        </section>
+        <section class="video-info">
+            <h2>Om videon</h2>
+            <p>Videon är filmad med min iPhone 17 Pro och exporterad i HandBrake som en webboptimerad MP4-fil utan ljudspår.</p>
+            <p>Klippet är implementerat med HTML-elementet <code>&lt;video&gt;</code> tillsammans med <code>loop</code> för att spela upp videon i en loop.
+            Med hjälp av CSS gör <code>object-fit: contain</code> att hela videon visas inom ytan bakom rubriken även på mindre skärmar. Rubriken ligger ovanpå videon med hjälp av <code>z-index</code>.</p>
         </section>
     </main>
+    <footer class="site-footer">
+        <p>Grafisk teknik för webb – Moment 3</p>
+        <a href="index.html">Till toppen</a>
+    </footer>
 </body>
 </html>
